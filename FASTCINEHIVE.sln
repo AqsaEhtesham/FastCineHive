@@ -1,9 +1,9 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.11.35222.181
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SFML_PRACTICE", "SFML_PRACTICE\SFML_PRACTICE.vcxproj", "{F167BAEB-C20E-42B2-B7AF-EFA99DBAAC8C}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FASTCINEHIVE", "FASTCINEHIVE\FASTCINEHIVE.vcxproj", "{F167BAEB-C20E-42B2-B7AF-EFA99DBAAC8C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

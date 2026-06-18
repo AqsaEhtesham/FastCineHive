@@ -18,3 +18,7 @@ Total Bill is : 10894
 Payment received is : 120000
 Change returned is : 109106
 <------------------------------------>
+Total Bill is : 15998
+Payment received is : 1410065408
+Change returned is : 1410049410
+<------------------------------------>
