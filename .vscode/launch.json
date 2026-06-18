@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug SFML Project (x64)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/x64/Debug/SFML_PRACTICE.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}/SFML_PRACTICE",
+      "environment": [],
+      "console": "integratedTerminal",
+      "preLaunchTask": "Build Debug x64"
+    },
+    {
+      "name": "Release SFML Project (x64)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/x64/Release/SFML_PRACTICE.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}/SFML_PRACTICE",
+      "environment": [],
+      "console": "integratedTerminal",
+      "preLaunchTask": "Build Release x64"
+    }
+  ]
+}
