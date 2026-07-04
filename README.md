@@ -105,10 +105,7 @@ This project is pre-configured with all header files and libraries, making it pl
 
 ---
 
-## Screenshots
 
-> [!NOTE]
-> *Add your application screenshots here once deployed.*
 
 | Welcome Screen | Seating Layout |
 | :---: | :---: |
@@ -125,8 +122,6 @@ This project is pre-configured with all header files and libraries, making it pl
 
 ---
 
-## Author
-*   **Your Name** - C++ Developer
 
 ---
 
